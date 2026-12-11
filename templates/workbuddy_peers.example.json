@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "projects": {
+    "example-project": {
+      "enabled": true,
+      "project_root": "<absolute-project-root>",
+      "max_tasks_per_root": 8,
+      "members": {
+        "<original-owner-chat-id>": {
+          "role": "participant",
+          "cwd": "<actual-owner-working-directory>",
+          "send_to_roles": []
+        }
+      },
+      "controllers": {},
+      "control_targets": {},
+      "authorized_roots": [],
+      "root_assignments": {}
+    }
+  }
+}

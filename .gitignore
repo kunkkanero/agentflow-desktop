@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.bak-*
+*.lock
+*.tmp
+
+# Machine-local runtime state & credentials (NEVER commit)
+engine/tasks/
+engine/logs/
+engine/task_inputs/
+engine/projects.json
+engine/sync_routes.json
+engine/workbuddy_peers.json
+engine/agents.json
+engine/workbuddy-gateway.json
+engine/codex-home/
+engine/status-dashboard.html
+.env

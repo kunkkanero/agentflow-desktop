@@ -1,0 +1,30 @@
+{
+  "id": "GOAL-EXAMPLE-001",
+  "project": "example-project",
+  "goal": "交付一个解决本项目实际问题的小工具及必要使用说明，由规划者自行拆解任务。",
+  "scope": "仅在本轮输出目录内写新成果与必要隔离测试；保持既有工程与权限，不发布、不修改生产数据。",
+  "inputs": ["<absolute-project-root>/README.md"],
+  "output_root": "<absolute-project-root>/outputs/example-run",
+  "planner": {
+    "app": "workbuddy",
+    "session_id": "<original-owner-chat-id>",
+    "cwd": "<actual-owner-working-directory>",
+    "basis": "本轮已核对的项目原负责人，承担规划与实现。"
+  },
+  "owners": {
+    "project-owner": {
+      "app": "workbuddy",
+      "session_id": "<original-owner-chat-id>",
+      "cwd": "<actual-owner-working-directory>",
+      "basis": "复用项目原职责，使用当前真实原聊天。"
+    }
+  },
+  "reviewer": {
+    "app": "codex",
+    "session_id": "<independent-reviewer-chat-id>",
+    "cwd": "<actual-reviewer-working-directory>",
+    "basis": "具有项目审计职责，独立于本轮规划者、实现者和主控。"
+  },
+  "max_steps": 4,
+  "max_attempts": 3
+}

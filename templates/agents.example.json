@@ -1,0 +1,21 @@
+{
+  "default_timeout_seconds": 900,
+  "agents": {
+    "codex": {
+      "enabled": true,
+      "label": "OpenAI Codex CLI"
+    },
+    "agy": {
+      "enabled": true,
+      "label": "Antigravity CLI"
+    },
+    "wb": {
+      "enabled": false,
+      "label": "WorkBuddy Connector Bridge (optional read-only)"
+    },
+    "wb_agent": {
+      "enabled": false,
+      "label": "WorkBuddy ACP Agent (optional background)"
+    }
+  }
+}

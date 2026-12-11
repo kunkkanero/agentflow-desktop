@@ -1,0 +1,11 @@
+{
+  "routes": [
+    {
+      "project_id": "my-project",
+      "target_thread_id": "<CODEX_MAIN_CHAT_UUID>",
+      "task_receivers": [
+        "<OPTIONAL_CODEX_AUDITOR_CHAT_UUID>"
+      ]
+    }
+  ]
+}

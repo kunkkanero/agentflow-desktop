@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "project_id": "example-project",
+      "project_root": "<absolute-project-root>",
+      "rules_entry": "AGENTS.md",
+      "handoff": "handoffs",
+      "outputs": "outputs",
+      "notes": "Replace placeholders through the existing project registration entry; reuse the original directory."
+    }
+  ]
+}
