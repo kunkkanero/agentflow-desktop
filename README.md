@@ -1,5 +1,9 @@
 # AgentFlow Desktop（一句话原桌面多 Agent 协作流）
 
+**Windows 可选 Skill · [用 Codex 调度 Antigravity 和 Chrome 里的 Gemini](skills/codex-agy-gemini-windows/SKILL.md)**
+
+AGY 原聊天写 PRD，Codex 把脱敏任务书交给 Gemini 网页，再取回成果、本地复测，按失败用例返工。含离线样例和双评审检查脚本。该扩展需要单独安装及授权的浏览器工具。以下三端核心协作独立运行。
+
 让 **Codex、WorkBuddy 和 Antigravity** 在你原本正在使用的**原桌面聊天**里自动交接任务、独立审计、有界返工并闭环交付——**不用 Computer Use 抢鼠标，不新开失忆后台替身，不开危险调试端口，空闲零模型消耗。**
 
 本仓库是一个**开箱可装的完整发布包**，同时包含：
@@ -57,7 +61,8 @@ agentflow-desktop/
 │   ├── desktop_goals.py             # 一句话目标规划 + 独立语义审计闭环
 │   ├── tick_runner.py               # 轻量本地状态机推进器（--once / --watch）
 │   └── *_bridge.cjs                 # Codex 原生线程薄桥接（复用本会话连接）
-├── skills/                          # 三份核心协作 Skill（已脱敏）
+├── skills/                          # 三份核心协作 Skill 和一份可选扩展
+│   ├── codex-agy-gemini-windows/SKILL.md  # 可选，单独安装
 │   ├── original-session-collaboration/SKILL.md
 │   ├── agentflow-original-receiver/SKILL.md
 │   └── goal-driven-delivery/SKILL.md

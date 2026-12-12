@@ -1,0 +1,22 @@
+{
+  "artifact": "demo-v1",
+  "threshold": 90,
+  "frontend": {
+    "artifact": "demo-v1",
+    "reviewer": "reviewer-a",
+    "state": "REPLIED",
+    "score": 93,
+    "open_blockers": 0,
+    "decision": "PASS",
+    "evidence": "空列表与零值能区分。"
+  },
+  "backend": {
+    "artifact": "demo-v1",
+    "reviewer": "reviewer-b",
+    "state": "REPLIED",
+    "score": 86,
+    "open_blockers": 1,
+    "decision": "REWORK_REQUIRED",
+    "evidence": "在线本次缺总数，上次为 12，实际仍为 12，应为未知。请同时保留离线可复用旧值的行为。"
+  }
+}

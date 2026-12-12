@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 调度 AGY 与 Gemini · Windows"
+  short_description: "由 Codex 转交原会话需求、提交 Gemini 网页任务并跟进本地复验与返工"
+  default_prompt: "用 $codex-agy-gemini-windows 调度 AGY 原会话写需求，将脱敏任务书转给 Chrome 里的 Gemini，检查成果并按失败用例返工。"
